@@ -17,8 +17,8 @@ public class GenerateTokenTest {
 	{
 		TokenPayload payload = new TokenPayload();
 		
-		payload.setClientEmail("mani" + System.currentTimeMillis() + "@gmail.com");
-		payload.setClientName("Manikandan");
+		payload.setClientEmail("yoga" + System.currentTimeMillis() + "@gmail.com");
+		payload.setClientName("Yoga");
 		
 		
 		Response response = RestAssured

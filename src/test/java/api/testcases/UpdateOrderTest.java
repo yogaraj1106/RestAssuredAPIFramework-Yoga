@@ -21,7 +21,7 @@ public class UpdateOrderTest extends BaseTest {
         // Create PATCH Payload
         UpdateOrderPayload payload = new UpdateOrderPayload();
 
-        payload.setCustomerName("Updated Mani");
+        payload.setCustomerName("Updated Yoga");
 
         // Send PATCH Request
         Response response = RestAssured
@@ -51,7 +51,7 @@ public class UpdateOrderTest extends BaseTest {
         // Update Payload
         UpdateOrderPayload payload = new UpdateOrderPayload();
 
-        payload.setCustomerName("Updated Mani");
+        payload.setCustomerName("Updated Yoga");
 
         // PATCH Request
         RestAssured
@@ -77,7 +77,7 @@ public class UpdateOrderTest extends BaseTest {
         // Validate Updated Name
         String updatedName = response.jsonPath().getString("customerName");
 
-        Assert.assertEquals(updatedName, "Updated Mani");
+        Assert.assertEquals(updatedName, "Updated Yoga");
 
         System.out.println("Updated Customer Name : " + updatedName);
     }

@@ -23,7 +23,7 @@ public class ExtentManager {
 
             extent.attachReporter(sparkReporter);
 
-            extent.setSystemInfo("Tester", "Manikandan");
+            extent.setSystemInfo("Tester", "Yoga");
 
             extent.setSystemInfo("Framework", "REST Assured + TestNG");
 

@@ -2,80 +2,80 @@
 <testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-17T16:10:23 IST" name="SimpleBooksAPISuite" finished-at="2026-05-17T16:10:52 IST" duration-ms="29300">
+  <suite started-at="2026-05-17T16:45:47 IST" name="SimpleBooksAPISuite" finished-at="2026-05-17T16:46:18 IST" duration-ms="31282">
     <groups>
     </groups>
-    <test started-at="2026-05-17T16:10:23 IST" name="API Automation Tests" finished-at="2026-05-17T16:10:52 IST" duration-ms="29300">
+    <test started-at="2026-05-17T16:45:47 IST" name="API Automation Tests" finished-at="2026-05-17T16:46:18 IST" duration-ms="31282">
       <class name="api.testcases.CreateOrderTest">
-        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.CreateOrderTest@44a2b17b]" started-at="2026-05-17T16:10:35 IST" name="setupToken" finished-at="2026-05-17T16:10:36 IST" duration-ms="493" status="PASS">
+        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.CreateOrderTest@7a56812e]" started-at="2026-05-17T16:46:01 IST" name="setupToken" finished-at="2026-05-17T16:46:02 IST" duration-ms="1016" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupToken -->
-        <test-method signature="createOrder()[pri:0, instance:api.testcases.CreateOrderTest@44a2b17b]" started-at="2026-05-17T16:10:36 IST" name="createOrder" finished-at="2026-05-17T16:10:37 IST" duration-ms="1059" status="PASS">
+        <test-method signature="createOrder()[pri:0, instance:api.testcases.CreateOrderTest@7a56812e]" started-at="2026-05-17T16:46:02 IST" name="createOrder" finished-at="2026-05-17T16:46:03 IST" duration-ms="1055" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createOrder -->
       </class> <!-- api.testcases.CreateOrderTest -->
       <class name="api.testcases.DeleteOrderTest">
-        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.DeleteOrderTest@7eb01b12]" started-at="2026-05-17T16:10:47 IST" name="setupToken" finished-at="2026-05-17T16:10:48 IST" duration-ms="926" status="PASS">
+        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.DeleteOrderTest@2f4854d6]" started-at="2026-05-17T16:46:11 IST" name="setupToken" finished-at="2026-05-17T16:46:12 IST" duration-ms="969" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupToken -->
-        <test-method signature="deleteOrder()[pri:0, instance:api.testcases.DeleteOrderTest@7eb01b12]" started-at="2026-05-17T16:10:48 IST" name="deleteOrder" finished-at="2026-05-17T16:10:50 IST" duration-ms="1444" status="PASS">
+        <test-method signature="deleteOrder()[pri:0, instance:api.testcases.DeleteOrderTest@2f4854d6]" started-at="2026-05-17T16:46:12 IST" name="deleteOrder" finished-at="2026-05-17T16:46:14 IST" duration-ms="2000" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteOrder -->
-        <test-method signature="verifyDeletedOrder()[pri:0, instance:api.testcases.DeleteOrderTest@7eb01b12]" started-at="2026-05-17T16:10:50 IST" name="verifyDeletedOrder" finished-at="2026-05-17T16:10:52 IST" duration-ms="2760" status="PASS">
+        <test-method signature="verifyDeletedOrder()[pri:0, instance:api.testcases.DeleteOrderTest@2f4854d6]" started-at="2026-05-17T16:46:14 IST" name="verifyDeletedOrder" finished-at="2026-05-17T16:46:18 IST" duration-ms="4388" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDeletedOrder -->
       </class> <!-- api.testcases.DeleteOrderTest -->
       <class name="api.testcases.UpdateOrderTest">
-        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.UpdateOrderTest@2a76b80a]" started-at="2026-05-17T16:10:42 IST" name="setupToken" finished-at="2026-05-17T16:10:43 IST" duration-ms="976" status="PASS">
+        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.UpdateOrderTest@7eb01b12]" started-at="2026-05-17T16:46:06 IST" name="setupToken" finished-at="2026-05-17T16:46:06 IST" duration-ms="476" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupToken -->
-        <test-method signature="updateOrder()[pri:0, instance:api.testcases.UpdateOrderTest@2a76b80a]" started-at="2026-05-17T16:10:43 IST" name="updateOrder" finished-at="2026-05-17T16:10:44 IST" duration-ms="1882" status="PASS">
+        <test-method signature="updateOrder()[pri:0, instance:api.testcases.UpdateOrderTest@7eb01b12]" started-at="2026-05-17T16:46:06 IST" name="updateOrder" finished-at="2026-05-17T16:46:08 IST" duration-ms="1968" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updateOrder -->
-        <test-method signature="verifyUpdatedOrder()[pri:0, instance:api.testcases.UpdateOrderTest@2a76b80a]" started-at="2026-05-17T16:10:44 IST" name="verifyUpdatedOrder" finished-at="2026-05-17T16:10:47 IST" duration-ms="2798" status="PASS">
+        <test-method signature="verifyUpdatedOrder()[pri:0, instance:api.testcases.UpdateOrderTest@7eb01b12]" started-at="2026-05-17T16:46:08 IST" name="verifyUpdatedOrder" finished-at="2026-05-17T16:46:11 IST" duration-ms="2935" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUpdatedOrder -->
       </class> <!-- api.testcases.UpdateOrderTest -->
       <class name="api.testcases.GenerateTokenTest">
-        <test-method signature="generateToken()[pri:0, instance:api.testcases.GenerateTokenTest@29d80d2b]" started-at="2026-05-17T16:10:32 IST" name="generateToken" finished-at="2026-05-17T16:10:35 IST" duration-ms="3313" status="PASS">
+        <test-method signature="generateToken()[pri:0, instance:api.testcases.GenerateTokenTest@58e1d9d]" started-at="2026-05-17T16:45:56 IST" name="generateToken" finished-at="2026-05-17T16:46:01 IST" duration-ms="4246" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- generateToken -->
       </class> <!-- api.testcases.GenerateTokenTest -->
       <class name="api.testcases.GetBooksTest">
-        <test-method signature="getAllBooks()[pri:0, instance:api.testcases.GetBooksTest@1be2019a]" started-at="2026-05-17T16:10:29 IST" name="getAllBooks" finished-at="2026-05-17T16:10:30 IST" duration-ms="508" status="PASS">
+        <test-method signature="getAllBooks()[pri:0, instance:api.testcases.GetBooksTest@29d80d2b]" started-at="2026-05-17T16:45:54 IST" name="getAllBooks" finished-at="2026-05-17T16:45:55 IST" duration-ms="985" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getAllBooks -->
-        <test-method signature="getFictionBooks()[pri:0, instance:api.testcases.GetBooksTest@1be2019a]" started-at="2026-05-17T16:10:30 IST" name="getFictionBooks" finished-at="2026-05-17T16:10:31 IST" duration-ms="975" status="PASS">
+        <test-method signature="getFictionBooks()[pri:0, instance:api.testcases.GetBooksTest@29d80d2b]" started-at="2026-05-17T16:45:55 IST" name="getFictionBooks" finished-at="2026-05-17T16:45:56 IST" duration-ms="972" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getFictionBooks -->
-        <test-method signature="getSingleBook()[pri:0, instance:api.testcases.GetBooksTest@1be2019a]" started-at="2026-05-17T16:10:31 IST" name="getSingleBook" finished-at="2026-05-17T16:10:32 IST" duration-ms="945" status="PASS">
+        <test-method signature="getSingleBook()[pri:0, instance:api.testcases.GetBooksTest@29d80d2b]" started-at="2026-05-17T16:45:56 IST" name="getSingleBook" finished-at="2026-05-17T16:45:56 IST" duration-ms="478" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getSingleBook -->
       </class> <!-- api.testcases.GetBooksTest -->
       <class name="api.testcases.StatusTest">
-        <test-method signature="verifyAPIStatus()[pri:0, instance:api.testcases.StatusTest@821330f]" started-at="2026-05-17T16:10:23 IST" name="verifyAPIStatus" finished-at="2026-05-17T16:10:29 IST" duration-ms="6038" status="PASS">
+        <test-method signature="verifyAPIStatus()[pri:0, instance:api.testcases.StatusTest@6f43c82]" started-at="2026-05-17T16:45:47 IST" name="verifyAPIStatus" finished-at="2026-05-17T16:45:54 IST" duration-ms="6624" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAPIStatus -->
       </class> <!-- api.testcases.StatusTest -->
       <class name="api.testcases.GetSingleOrderTest">
-        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.GetSingleOrderTest@7a56812e]" started-at="2026-05-17T16:10:37 IST" name="setupToken" finished-at="2026-05-17T16:10:38 IST" duration-ms="992" status="PASS">
+        <test-method is-config="true" signature="setupToken()[pri:0, instance:api.testcases.GetSingleOrderTest@2a76b80a]" started-at="2026-05-17T16:46:03 IST" name="setupToken" finished-at="2026-05-17T16:46:04 IST" duration-ms="986" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupToken -->
-        <test-method signature="getSingleOrder()[pri:0, instance:api.testcases.GetSingleOrderTest@7a56812e]" started-at="2026-05-17T16:10:38 IST" name="getSingleOrder" finished-at="2026-05-17T16:10:42 IST" duration-ms="3917" status="PASS">
+        <test-method signature="getSingleOrder()[pri:0, instance:api.testcases.GetSingleOrderTest@2a76b80a]" started-at="2026-05-17T16:46:04 IST" name="getSingleOrder" finished-at="2026-05-17T16:46:06 IST" duration-ms="1981" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getSingleOrder -->

@@ -34,7 +34,7 @@ public class GetSingleOrderTest extends BaseTest {
         // Validate Customer Name
         String customerName = response.jsonPath().getString("customerName");
 
-        Assert.assertEquals(customerName, "Manikandan");
+        Assert.assertEquals(customerName, "Yoga");
 
         System.out.println("Customer Name : " + customerName);
     }

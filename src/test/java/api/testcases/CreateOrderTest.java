@@ -30,7 +30,7 @@ public class CreateOrderTest extends BaseTest {
         OrderPayload payload = new OrderPayload();
 
         payload.setBookId(1);
-        payload.setCustomerName("Manikandan");
+        payload.setCustomerName("Yoga");
         
         logger.info("Starting Create Order API Test");
 
