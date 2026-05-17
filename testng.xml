@@ -1,0 +1,31 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SimpleBooksAPISuite">
+
+	<listeners>
+    	<listener class-name="api.listeners.ExtentListener"/>
+	</listeners>
+
+    <test name="API Automation Tests">
+
+        <classes>
+
+            <class name="api.testcases.StatusTest"/>
+
+            <class name="api.testcases.GetBooksTest"/>
+
+            <class name="api.testcases.GenerateTokenTest"/>
+
+            <class name="api.testcases.CreateOrderTest"/>
+
+            <class name="api.testcases.GetSingleOrderTest"/>
+
+            <class name="api.testcases.UpdateOrderTest"/>
+
+            <class name="api.testcases.DeleteOrderTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
